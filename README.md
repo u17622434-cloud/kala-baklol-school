@@ -1,19 +1,19 @@
 # Stickman School Days 3D
 
-A cheerful browser-based 3D school-life game with seven stickman students, a walkable school campus, classrooms, a library, cafeteria, art room, courtyard, and garden.
+A cheerful browser-based school-life game with a 3D campus inspired by the supplied school reference image and seven 2D stickman characters. The map includes a large school building, front assembly courtyard, entrance gates, football field, basketball court, garden, and tree-lined campus.
 
 ## Run the game
 
-Open `index.html` in Chrome while connected to the internet. The game loads Three.js from jsDelivr, so an internet connection is needed for the 3D graphics library.
+Open `index.html` in Chrome while connected to the internet. Three.js is loaded from jsDelivr for the 3D graphics.
 
 ## Controls
 
 - **WASD** or **arrow keys** to walk
-- **E** to talk to a nearby friend or use a nearby room
+- **E** to talk to a nearby friend or use a nearby place
 - **1–7** or click a student to switch characters
 - **Space** to wave hello
 - On touch screens, use the on-screen arrows and interaction button
 
-## Add friends' names and photos
+## Friends' photos
 
-Edit a student's name in the roster and press Enter or leave the field to save it. Use **Photo** to choose a face image. The game crops the image into a round face badge on the stickman. Names and photos are stored in that browser on that device; photos are not uploaded to a server. Use friends' photos only with their permission. Browser storage has limits, so smaller images work best.
+The game loads the repository photos for **Ayan** (`Ayan.jpj`), **Pranay** (`pranay.jpj`), **Tilak** (`Tilak.jpj`), **Shreedher** (`shreedher.jpj`), and **KAVLYA** (`KAVLYA.jpj`) as face crops on the 2D stickman characters. The other two character names/photos can be changed in the roster. Uploaded photos are public repository files, so only include images you have permission to share publicly. Names and replacements are saved in the current browser.
